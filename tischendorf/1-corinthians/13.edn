@@ -1,0 +1,239 @@
+{:lang :tpi,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "sapos"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "ol tok ples"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "bilong ol man"]
+   ["λαλῶ" "mi tok"]
+   ["καὶ" "na"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "bilong ol ensel"]
+   ["ἀγάπην" "lav"]
+   ["δὲ" "tasol"]
+   ["μὴ" "nogat"]
+   ["ἔχω," "mi gat"]
+   ["γέγονα" "mi kamap"]
+   ["χαλκὸς" "kopa"]
+   ["ἠχῶν" "i wok long singaut nating"]
+   ["ἢ" "o"]
+   ["κύμβαλον" "saundel"]
+   ["ἀλαλάζον." "i givim singaut nating"]],
+  2
+  [["καὶ" "na"]
+   ["ἐὰν" "sapos"]
+   ["ἔχω" "mi gat"]
+   ["προφητείαν" "tok profet"]
+   ["καὶ" "na"]
+   ["εἰδῶ" "mi save"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "ol samting haptai"]
+   ["πάντα" "olgeta"]
+   ["καὶ" "na"]
+   ["πᾶσαν" "olgeta"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "save"]
+   ["καὶ" "na"]
+   ["ἐὰν" "sapos"]
+   ["ἔχω" "mi gat"]
+   ["πᾶσαν" "olgeta"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "bilip"]
+   ["ὥστε" "olsem na"]
+   ["ὄρη" "maunden"]
+   ["μεθιστάναι," "long bilivim ol i go"]
+   ["ἀγάπην" "lav"]
+   ["δὲ" "tasol"]
+   ["μὴ" "nogat"]
+   ["ἔχω," "mi gat"]
+   ["οὐθέν" "nating"]
+   ["εἰμι." "mi stap"]],
+  3
+  [["καὶ" "na"]
+   ["ἐὰν" "sapos"]
+   ["ψωμίσω" "mi givim kaikai"]
+   ["πάντα" "olgeta"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "ol samting i stap"]
+   ["μου," "bilong mi"]
+   ["καὶ" "na"]
+   ["ἐὰν" "sapos"]
+   ["παραδῶ" "mi givim olgeta"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "bodi"]
+   ["μου" "bilong mi"]
+   ["ἵνα" "bilong"]
+   ["καυθήσομαι," "ol bai kukim mi long paia"]
+   ["ἀγάπην" "lav"]
+   ["δὲ" "tasol"]
+   ["μὴ" "nogat"]
+   ["ἔχω," "mi gat"]
+   ["οὐθὲν" "nating"]
+   ["ὠφελοῦμαι." "em i gutpela long mi"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "lav"]
+   ["μακροθυμεῖ," "i holim pas gut"]
+   ["χρηστεύεται" "i stap gutpela long ol narapela"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "lav"]
+   ["οὐ" "nogat"]
+   ["ζηλοῖ," "i belhat long narapela"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "lav"]
+   ["οὐ" "nogat"]
+   ["περπερεύεται," "i laik swagim nem"]
+   ["οὐ" "nogat"]
+   ["φυσιοῦται," "i proud ia"]],
+  5
+  [["οὐκ" "nogat"]
+   ["ἀσχημονεῖ," "i wok olsem ol samting i no stret"]
+   ["οὐ" "nogat"]
+   ["ζητεῖ" "i painim"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "bilong em yet"]
+   ["οὐ" "nogat"]
+   ["παροξύνεται," "i belhat nogut tru"]
+   ["οὐ" "nogat"]
+   ["λογίζεται" "i tingting bilong"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "samting nogut"]],
+  6
+  [["οὐ" "nogat"]
+   ["χαίρει" "i amamas"]
+   ["ἐπὶ" "long"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "olgeta ol i wok long rong pasin"]
+   ["συνχαίρει" "i amamas wantaim"]
+   ["δὲ" "tasol"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "tru"]],
+  7
+  [["πάντα" "olgeta"]
+   ["στέγει," "i holim pas"]
+   ["πάντα" "olgeta"]
+   ["πιστεύει," "i bilipim"]
+   ["πάντα" "olgeta"]
+   ["ἐλπίζει," "i luksave gutpela taim bilong kam"]
+   ["πάντα" "olgeta"]
+   ["ὑπομένει." "i pasis nogut tru"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "lav"]
+   ["οὐδέποτε" "neva"]
+   ["πίπτει·" "i pundaun"]
+   ["εἴτε" "sapos"]
+   ["δὲ" "tasol"]
+   ["προφητεῖαι," "ol tok profet"]
+   ["καταργηθήσονται·" "bai i no wok moa"]
+   ["εἴτε" "sapos"]
+   ["γλῶσσαι," "ol tok ples"]
+   ["παύσονται·" "bai i stap"]
+   ["εἴτε" "sapos"]
+   ["γνῶσις," "save"]
+   ["καταργηθήσεται." "bai i no wok moa"]],
+  9
+  [["ἐκ" "long"]
+   ["μέρους" "wanpela hap tasol"]
+   ["γὰρ" "bilong"]
+   ["γινώσκομεν" "yumi save"]
+   ["καὶ" "na"]
+   ["ἐκ" "long"]
+   ["μέρους" "wanpela hap tasol"]
+   ["προφητεύομεν·" "yumi autim tok profet"]],
+  10
+  [["ὅταν" "taim"]
+   ["δὲ" "tasol"]
+   ["ἔλθῃ" "i kam"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "samting olgeta i pinis"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "long"]
+   ["μέρους" "wanpela hap tasol"]
+   ["καταργηθήσεται." "bai i no wok moa"]],
+  11
+  [["ὅτε" "taim"]
+   ["ἤμην" "mi stap"]
+   ["νήπιος," "pikinini nogut tingting"]
+   ["ἐλάλουν" "mi save tok"]
+   ["ὡς" "olsem"]
+   ["νήπιος," "pikinini nogut tingting"]
+   ["ἐφρόνουν" "mi save tingting"]
+   ["ὡς" "olsem"]
+   ["νήπιος," "pikinini nogut tingting"]
+   ["ἐλογιζόμην" "mi save skelim"]
+   ["ὡς" "olsem"]
+   ["νήπιος·" "pikinini nogut tingting"]
+   ["ὅτε" "taim"]
+   ["γέγονα" "mi kamapin"]
+   ["ἀνήρ," "man"]
+   ["κατήργηκα" "mi rausim pinis"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "pikinini nogut tingting"]],
+  12
+  [["βλέπομεν" "yumi lukim"]
+   ["γὰρ" "bilong"]
+   ["ἄρτι" "nau"]
+   ["δι'" "long"]
+   ["ἐσόπτρου" "spia bilong lukluk"]
+   ["ἐν" "long"]
+   ["αἰνίγματι," "tok hait"]
+   ["τότε" "taim ia"]
+   ["δὲ" "tasol"]
+   ["πρόσωπον" "pes"]
+   ["πρὸς" "wantaim"]
+   ["πρόσωπον·" "pes"]
+   ["ἄρτι" "nau"]
+   ["γινώσκω" "mi save"]
+   ["ἐκ" "long"]
+   ["μέρους," "wanpela hap"]
+   ["τότε" "taim ia"]
+   ["δὲ" "tasol"]
+   ["ἐπιγνώσομαι" "bai mi save gutpela"]
+   ["καθὼς" "olsem"]
+   ["καὶ" "na"]
+   ["ἐπεγνώσθην." "ol i save mi gutpela"]],
+  13
+  [["νυνὶ" "nau"]
+   ["δὲ" "tasol"]
+   ["μένει" "i stap"]
+   ["πίστις," "bilip"]
+   ["ἐλπίς," "spes"]
+   ["ἀγάπη," "lav"]
+   ["τὰ" "[art.]"]
+   ["τρία" "tri"]
+   ["ταῦτα·" "dispela"]
+   ["μείζων" "bikpela tru"]
+   ["δὲ" "tasol"]
+   ["τούτων" "bilong ol dispela"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "lav"]]}}

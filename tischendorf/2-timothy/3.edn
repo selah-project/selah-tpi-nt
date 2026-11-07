@@ -1,0 +1,285 @@
+{:lang :tpi,
+ :book :2-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "071daeb41365acf5aaf9ecce27003a8bab8d96daf8d5183527ea7ae53db4f9bd"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z",
+  14 "2026-10-18T08:24:21.966994514Z",
+  15 "2026-10-18T08:24:21.966994514Z",
+  16 "2026-10-18T08:24:21.966994514Z",
+  17 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τοῦτο" "dispela"]
+   ["δὲ" "tasol"]
+   ["γίνωσκε," "saveim"]
+   ["ὅτι" "olsem"]
+   ["ἐν" "long"]
+   ["ἐσχάταις" "las taim bilong"]
+   ["ἡμέραις" "ol de"]
+   ["ἐνστήσονται" "ol taim i no gut bai i kamap"]
+   ["καιροὶ" "ol taim"]
+   ["χαλεποί·" "hatpela"]],
+  2
+  [["ἔσονται" "ol man bai i stap"]
+   ["γὰρ" "bilong wanem"]
+   ["οἱ" "[at.]"]
+   ["ἄνθρωποι" "ol man"]
+   ["φίλαυτοι," "ol i laikim yet long ol yet"]
+   ["φιλάργυροι," "ol i hangre long mani"]
+   ["ἀλαζόνες," "ol man i tok gutpela tok bot em i nogat"]
+   ["ὑπερήφανοι," "ol i tingting nem long ol yet"]
+   ["βλάσφημοι," "ol i tok tok nogut"]
+   ["γονεῦσιν" "long ol papa mama"]
+   ["ἀπειθεῖς," "ol i no harim tok"]
+   ["ἀχάριστοι," "ol i no gat tenkyu"]
+   ["ἀνόσιοι," "ol i no save long God"]],
+  3
+  [["ἄστοργοι," "ol i no gat marimari long ol narapela"]
+   ["ἄσπονδοι," "ol i no save mekim pis"]
+   ["διάβολοι," "ol i toktok nogut long ol narapela"]
+   ["ἀκρατεῖς," "ol i no inap holim yet"]
+   ["ἀνήμεροι," "ol i wailpela"]
+   ["ἀφιλάγαθοι," "ol i no laikim gutpela pasin"]],
+  4
+  [["προδόται," "ol sella man"]
+   ["προπετεῖς," "ol i wokabaut wantaim het nating"]
+   ["τετυφωμένοι," "ol i tingting long ol yet olgeta"]
+   ["φιλήδονοι" "ol i laikim gutpela krankai"]
+   ["μᾶλλον" "moa"]
+   ["ἢ" "o long"]
+   ["φιλόθεοι," "ol i laikim God"]],
+  5
+  [["ἔχοντες" "ol i gat"]
+   ["μόρφωσιν" "lukluk bilong"]
+   ["εὐσεβείας" "skul gut long God"]
+   ["τὴν" "[at.]"]
+   ["δὲ" "tasol"]
+   ["δύναμιν" "strong bilong"]
+   ["αὐτῆς" "en"]
+   ["ἠρνημένοι·" "ol i singautim nogat"]
+   ["καὶ" "na"]
+   ["τούτους" "ol man ya"]
+   ["ἀποτρέπου." "yu ken kirap na lusim ol"]],
+  6
+  [["ἐκ" "long"]
+   ["τούτων" "ol man ya"]
+   ["γάρ" "bilong wanem"]
+   ["εἰσιν" "ol i stap"]
+   ["οἱ" "[at.]"]
+   ["ἐνδύνοντες" "ol i smugl i go insait"]
+   ["εἰς" "long"]
+   ["τὰς" "[at.]"]
+   ["οἰκίας" "ol haus"]
+   ["καὶ" "na"]
+   ["αἰχμαλωτίζοντες" "ol i kapsaitim ol meri olsem kalabus"]
+   ["γυναικάρια" "ol liklik meri"]
+   ["σεσωρευμένα" "ol i sorem up olgeta"]
+   ["ἁμαρτίαις," "wantaim ol sin"]
+   ["ἀγόμενα" "ol i wokim ol i go"]
+   ["ἐπιθυμίαις" "wantaim ol laik bilong bodi"]
+   ["ποικίλαις," "ol kain kain"]],
+  7
+  [["πάντοτε" "oltaim"]
+   ["μανθάνοντα" "ol i save painim save"]
+   ["καὶ" "na"]
+   ["μηδέποτε" "neva"]
+   ["εἰς" "long"]
+   ["ἐπίγνωσιν" "save long"]
+   ["ἀληθείας" "tru"]
+   ["ἐλθεῖν" "i no inap kamap"]
+   ["δυνάμενα." "ol i no inap"]],
+  8
+  [["ὃν" "we"]
+   ["τρόπον" "pasin bilong"]
+   ["δὲ" "tasol"]
+   ["Ἰάννης" "Yanes"]
+   ["καὶ" "na"]
+   ["Ἰαμβρῆς" "Yambris"]
+   ["ἀντέστησαν" "ol i stanap agens"]
+   ["Μωϋσεῖ," "long Mose"]
+   ["οὕτως" "olsem"]
+   ["καὶ" "na"]
+   ["οὗτοι" "ol man ya"]
+   ["ἀνθίστανται" "ol i stanap agens"]
+   ["τῇ" "[at.]"]
+   ["ἀληθείᾳ," "tru"]
+   ["ἄνθρωποι" "ol man"]
+   ["κατεφθαρμένοι" "ol tingting i bagarap olgeta"]
+   ["τὸν" "[at.]"]
+   ["νοῦν," "tingting"]
+   ["ἀδόκιμοι" "ol i no gutpela long noting"]
+   ["περὶ" "long"]
+   ["τὴν" "[at.]"]
+   ["πίστιν·" "bilibel"]],
+  9
+  [["ἀλλ'" "tasol"]
+   ["οὐ" "no"]
+   ["προκόψουσιν" "bai ol i go het moa"]
+   ["ἐπὶ" "long"]
+   ["πλεῖον," "moa"]
+   ["ἡ" "[at.]"]
+   ["γὰρ" "bilong wanem"]
+   ["ἄνοια" "olge wok nogut bilong tingting"]
+   ["αὐτῶν" "bilong ol"]
+   ["ἔκδηλος" "bai i kamap klia tru"]
+   ["ἔσται" "bai i stap"]
+   ["πᾶσιν," "long olgeta man"]
+   ["ὡς" "olsem"]
+   ["καὶ" "na"]
+   ["ἡ" "[at.]"]
+   ["ἐκείνων" "bilong ol man ya"]
+   ["ἐγένετο." "i kamap"]],
+  10
+  [["Σὺ" "yu"]
+   ["δὲ" "tasol"]
+   ["παρηκολούθησάς" "yu bihainim mi"]
+   ["μου" "bilong mi"]
+   ["τῇ" "[at.]"]
+   ["διδασκαλίᾳ," "skul"]
+   ["τῇ" "[at.]"]
+   ["ἀγωγῇ," "pasin bilong wokabaut"]
+   ["τῇ" "[at.]"]
+   ["προθέσει," "ol tingting bilong mekim"]
+   ["τῇ" "[at.]"]
+   ["πίστει," "bilibel"]
+   ["τῇ" "[at.]"]
+   ["μακροθυμίᾳ," "pasin bilong wet gut"]
+   ["τῇ" "[at.]"]
+   ["ἀγάπῃ," "olv luvs"]
+   ["τῇ" "[at.]"]
+   ["ὑπομονῇ," "pasin bilong holim strong"]],
+  11
+  [["τοῖς" "[at.]"]
+   ["διωγμοῖς," "ol trausim"]
+   ["τοῖς" "[at.]"]
+   ["παθήμασιν," "ol pen"]
+   ["οἷά" "olsem"]
+   ["μοι" "long mi"]
+   ["ἐγένετο" "i kamap"]
+   ["ἐν" "long"]
+   ["Ἀντιοχείᾳ," "Antiokea"]
+   ["ἐν" "long"]
+   ["Ἰκονίῳ," "Ikonio"]
+   ["ἐν" "long"]
+   ["Λύστροις·" "Lustra"]
+   ["οἵους" "olsem"]
+   ["διωγμοὺς" "ol trausim"]
+   ["ὑπήνεγκα," "mi pentru"]
+   ["καὶ" "na"]
+   ["ἐκ" "long"]
+   ["πάντων" "olgeta"]
+   ["με" "mi"]
+   ["ἐρύσατο" "i rausim mi i kamap gut"]
+   ["ὁ" "[at.]"]
+   ["κύριος." "Bikpela"]],
+  12
+  [["καὶ" "na"]
+   ["πάντες" "olgeta"]
+   ["δὲ" "tasol"]
+   ["οἱ" "[at.]"]
+   ["θέλοντες" "ol i laikim"]
+   ["ζῆν" "libim"]
+   ["εὐσεβῶς" "long gutpela pasin"]
+   ["ἐν" "long"]
+   ["Χριστῷ" "Krais"]
+   ["Ἰησοῦ" "Jesus"]
+   ["διωχθήσονται." "bai ol i trausim ol"]],
+  13
+  [["Πονηροὶ" "ol man nogut"]
+   ["δὲ" "tasol"]
+   ["ἄνθρωποι" "ol man"]
+   ["καὶ" "na"]
+   ["γόητες" "ol man giaman"]
+   ["προκόψουσιν" "bai ol i go het moa"]
+   ["ἐπὶ" "long"]
+   ["τὸ" "[at.]"]
+   ["χεῖρον," "samting nogut moa"]
+   ["πλανῶντες" "giamanim"]
+   ["καὶ" "na"]
+   ["πλανώμενοι." "ol i giaman long ol yet"]],
+  14
+  [["σὺ" "yu"]
+   ["δὲ" "tasol"]
+   ["μένε" "stap"]
+   ["ἐν" "long"]
+   ["οἷς" "ol samting"]
+   ["ἔμαθες" "yu bin learnim"]
+   ["καὶ" "na"]
+   ["ἐπιστώθης," "yu bin bilip long"]
+   ["εἰδὼς" "save"]
+   ["παρὰ" "bilong"]
+   ["τίνων" "husat"]
+   ["ἔμαθες," "yu bin learnim"]],
+  15
+  [["καὶ" "na"]
+   ["ὅτι" "bilong"]
+   ["ἀπὸ" "stat long"]
+   ["βρέφους" "taim yu liklik pikinini yet"]
+   ["ἱερὰ" "holi"]
+   ["γράμματα" "ol buk"]
+   ["οἶδας," "yu save long ol"]
+   ["τὰ" "[at.]"]
+   ["δυνάμενά" "i ken"]
+   ["σε" "yu"]
+   ["σοφίσαι" "givim save long yu"]
+   ["εἰς" "long"]
+   ["σωτηρίαν" "sekim yu"]
+   ["διὰ" "long"]
+   ["πίστεως" "bilip"]
+   ["τῆς" "[at.]"]
+   ["ἐν" "long"]
+   ["Χριστῷ" "Krais"]
+   ["Ἰησοῦ." "Jesus"]],
+  16
+  [["πᾶσα" "Olgeta"]
+   ["γραφὴ" "tok i ritim long buk"]
+   ["θεόπνευστος" "God i givim win long en"]
+   ["καὶ" "na"]
+   ["ὠφέλιμος" "i gutpela long yu"]
+   ["πρὸς" "long"]
+   ["διδασκαλίαν," "skulim"]
+   ["πρὸς" "long"]
+   ["ἐλεγμόν," "soim rong"]
+   ["πρὸς" "long"]
+   ["ἐπανόρθωσιν," "stretim bek"]
+   ["πρὸς" "long"]
+   ["παιδείαν" "trainim stret"]
+   ["τὴν" "[at.]"]
+   ["ἐν" "long"]
+   ["δικαιοσύνῃ," "stretpela pasin"]],
+  17
+  [["ἵνα" "bilong"]
+   ["ἄρτιος" "wanpela i orait olgeta"]
+   ["ᾖ" "em i"]
+   ["ὁ" "[at.]"]
+   ["τοῦ" "[at.]"]
+   ["θεοῦ" "bilong God"]
+   ["ἄνθρωπος," "man"]
+   ["πρὸς" "long"]
+   ["πᾶν" "olgeta"]
+   ["ἔργον" "wok"]
+   ["ἀγαθὸν" "gutpela"]
+   ["ἐξηρτισμένος." "i redi olgeta"]]}}

@@ -1,0 +1,774 @@
+{:lang :tpi,
+ :book :mark,
+ :chapter 15,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "a1b3aab2e7bb46e77ddd62704aa3e7d497873150133d0828a2db35aed6be9a5d"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z",
+  14 "2026-10-18T08:24:21.966994514Z",
+  15 "2026-10-18T08:24:21.966994514Z",
+  16 "2026-10-18T08:24:21.966994514Z",
+  17 "2026-10-18T08:24:21.966994514Z",
+  18 "2026-10-18T08:24:21.966994514Z",
+  19 "2026-10-18T08:24:21.966994514Z",
+  20 "2026-10-18T08:24:21.966994514Z",
+  21 "2026-10-18T08:24:21.966994514Z",
+  22 "2026-10-18T08:24:21.966994514Z",
+  23 "2026-10-18T08:24:21.966994514Z",
+  24 "2026-10-18T08:24:21.966994514Z",
+  25 "2026-10-18T08:24:21.966994514Z",
+  26 "2026-10-18T08:24:21.966994514Z",
+  27 "2026-10-18T08:24:21.966994514Z",
+  29 "2026-10-18T08:24:21.966994514Z",
+  30 "2026-10-18T08:24:21.966994514Z",
+  31 "2026-10-18T08:24:21.966994514Z",
+  32 "2026-10-18T08:24:21.966994514Z",
+  33 "2026-10-18T08:24:21.966994514Z",
+  34 "2026-10-18T08:24:21.966994514Z",
+  35 "2026-10-18T08:24:21.966994514Z",
+  36 "2026-10-18T08:24:21.966994514Z",
+  37 "2026-10-18T08:24:21.966994514Z",
+  38 "2026-10-18T08:24:21.966994514Z",
+  39 "2026-10-18T08:24:21.966994514Z",
+  40 "2026-10-18T08:24:21.966994514Z",
+  41 "2026-10-18T08:24:21.966994514Z",
+  42 "2026-10-18T08:24:21.966994514Z",
+  43 "2026-10-18T08:24:21.966994514Z",
+  44 "2026-10-18T08:24:21.966994514Z",
+  45 "2026-10-18T08:24:21.966994514Z",
+  46 "2026-10-18T08:24:21.966994514Z",
+  47 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Καὶ" "na"]
+   ["εὐθὺς" "stret tru"]
+   ["πρωῒ" "long klok moning i kirap"]
+   ["συμβούλιον" "kot sanap wantaim"]
+   ["ἑτοιμάσαντες" "ol i redim"]
+   ["οἱ" "[art.]"]
+   ["ἀρχιερεῖς" "ol bikpela pris"]
+   ["μετὰ" "wantaim"]
+   ["τῶν" "[art.]"]
+   ["πρεσβυτέρων" "ol olpela man bilong lukautim"]
+   ["καὶ" "na"]
+   ["τῶν" "[art.]"]
+   ["γραμματέων" "ol man bilong ritim lo"]
+   ["καὶ" "na"]
+   ["ὅλον" "olgeta"]
+   ["τὸ" "[art.]"]
+   ["συνέδριον," "Sanedrin"]
+   ["δήσαντες" "ol i bajim"]
+   ["τὸν" "[art.]"]
+   ["Ἰησοῦν" "Jisas"]
+   ["ἀπήνεγκαν" "ol i karim em i go"]
+   ["καὶ" "na"]
+   ["παρέδωκαν" "ol givim em ova"]
+   ["Πειλάτῳ." "long Pilat"]],
+  2
+  [["καὶ" "na"]
+   ["ἐπηρώτησεν" "em i askim"]
+   ["αὐτὸν" "em"]
+   ["ὁ" "[art.]"]
+   ["Πειλᾶτος·" "Pilat"]
+   ["σὺ" "yu"]
+   ["εἶ" "yu stap"]
+   ["ὁ" "[art.]"]
+   ["βασιλεὺς" "king"]
+   ["τῶν" "bilong"]
+   ["Ἰουδαίων;" "ol man Judaia"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["ἀποκριθεὶς" "em bin bekim"]
+   ["αὐτῷ" "long em"]
+   ["λέγει·" "em i tok"]
+   ["σὺ" "yu"]
+   ["λέγεις." "yu tok"]],
+  3
+  [["καὶ" "na"]
+   ["κατηγόρουν" "ol i kotim em"]
+   ["αὐτοῦ" "bilong en"]
+   ["οἱ" "[art.]"]
+   ["ἀρχιερεῖς" "ol bikpela pris"]
+   ["πολλά." "planti olgeta"]],
+  4
+  [["ὁ" "[art.]"]
+   ["δὲ" "na"]
+   ["Πειλᾶτος" "Pilat"]
+   ["πάλιν" "gen"]
+   ["ἐπηρώτα" "em i askim"]
+   ["αὐτὸν·" "em"]
+   ["οὐκ" "nogat"]
+   ["ἀποκρίνῃ" "yu bekim"]
+   ["οὐδέν;" "samting i no stap"]
+   ["ἴδε" "lukim"]
+   ["πόσα" "hamas ol samting"]
+   ["σου" "bilong yu"]
+   ["κατηγοροῦσιν." "ol i kotim"]],
+  5
+  [["ὁ" "[art.]"]
+   ["δὲ" "na"]
+   ["Ἰησοῦς" "Jisas"]
+   ["οὐκέτι" "nomo"]
+   ["οὐδὲν" "samting i no stap"]
+   ["ἀπεκρίθη," "em bin bekim"]
+   ["ὥστε" "olsem na"]
+   ["θαυμάζειν" "bilong surikim"]
+   ["τὸν" "[art.]"]
+   ["Πειλᾶτον." "Pilat"]],
+  6
+  [["Κατὰ" "Long taim bilong"]
+   ["δὲ" "na"]
+   ["ἑορτὴν" "festival"]
+   ["ἀπέλυεν" "em i rausim ol man long kalabus"]
+   ["αὐτοῖς" "long ol"]
+   ["ἕνα" "wanpela"]
+   ["δέσμιον" "man bilong kalabus"]
+   ["ὃν" "em"]
+   ["παρῃτοῦντο." "ol i laikim olsem"]],
+  7
+  [["ἦν" "em i stap"]
+   ["δὲ" "na"]
+   ["ὁ" "[art.]"]
+   ["λεγόμενος" "ol i kolim"]
+   ["Βαραββᾶς" "Barabas"]
+   ["μετὰ" "wantaim"]
+   ["τῶν" "[art.]"]
+   ["στασιαστῶν" "ol man i kamap trakbl"]
+   ["δεδεμένος," "em i bin bajim"]
+   ["οἵτινες" "ol dispela man"]
+   ["ἐν" "long"]
+   ["τῇ" "[art.]"]
+   ["στάσει" "traubl"]
+   ["φόνον" "kilim man"]
+   ["πεποιήκεισαν." "ol i wokim"]],
+  8
+  [["καὶ" "na"]
+   ["ἀναβὰς" "i go antap"]
+   ["ὁ" "[art.]"]
+   ["ὄχλος" "planti man"]
+   ["ἤρξατο" "i stat"]
+   ["αἰτεῖσθαι" "bilong askim"]
+   ["καθὼς" "olsem"]
+   ["ἐποίει" "em i wokim"]
+   ["αὐτοῖς." "long ol"]],
+  9
+  [["ὁ" "[art.]"]
+   ["δὲ" "na"]
+   ["Πειλᾶτος" "Pilat"]
+   ["ἀπεκρίθη" "em bin bekim"]
+   ["αὐτοῖς" "long ol"]
+   ["λέγων·" "i tok"]
+   ["θέλετε" "yupela laikim"]
+   ["ἀπολύσω" "mi bai rausim em long kalabus"]
+   ["ὑμῖν" "long yupela"]
+   ["τὸν" "[art.]"]
+   ["βασιλέα" "king"]
+   ["τῶν" "bilong"]
+   ["Ἰουδαίων;" "ol man Judaia"]],
+  10
+  [["ἐγίνωσκεν" "em i save"]
+   ["γὰρ" "bilong wanem"]
+   ["ὅτι" "se"]
+   ["διὰ" "bilong"]
+   ["φθόνον" "suspenden"]
+   ["παραδεδώκεισαν" "ol i bin givim em ova"]
+   ["αὐτὸν" "em"]
+   ["οἱ" "[art.]"]
+   ["ἀρχιερεῖς." "ol bikpela pris"]],
+  11
+  [["οἱ" "[art.]"]
+   ["δὲ" "na"]
+   ["ἀρχιερεῖς" "ol bikpela pris"]
+   ["ἀνέσεισαν" "ol i kausim ol man kirap"]
+   ["τὸν" "[art.]"]
+   ["ὄχλον" "planti man"]
+   ["ἵνα" "bilong"]
+   ["μᾶλλον" "moa"]
+   ["τὸν" "[art.]"]
+   ["Βαραββᾶν" "Barabas"]
+   ["ἀπολύσῃ" "em rausim em long kalabus"]
+   ["αὐτοῖς." "long ol"]],
+  12
+  [["ὁ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["Πειλᾶτος" "Pilatus"]
+   ["πάλιν" "gen"]
+   ["ἀποκριθεὶς" "wanem em i bekim tok"]
+   ["ἔλεγεν" "i tokim"]
+   ["αὐτοῖς·" "olgeta"]
+   ["τί" "wanem"]
+   ["οὖν" "olsem na"]
+   ["θέλετε" "yupla laikim"]
+   ["ποιήσω" "mi wokim"]
+   ["ὃν" "man"]
+   ["λέγετε" "yupla tok"]
+   ["τὸν" "[art.]"]
+   ["βασιλέα" "king"]
+   ["τῶν" "[art.]"]
+   ["Ἰουδαίων;" "bilong ol man Jut"]],
+  13
+  [["οἱ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["πάλιν" "gen"]
+   ["ἔκραξαν·" "ol i singautut strong"]
+   ["σταύρωσον" "yu kilim em long kros"]
+   ["αὐτόν." "em"]],
+  14
+  [["ὁ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["Πειλᾶτος" "Pilatus"]
+   ["ἔλεγεν" "i tokim"]
+   ["αὐτοῖς·" "olgeta"]
+   ["τί" "wanem"]
+   ["γὰρ" "bilong wanem"]
+   ["ἐποίησεν" "em i wokim"]
+   ["κακόν;" "samting nogut"]
+   ["οἱ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["περισσῶς" "olgeta moa yet"]
+   ["ἔκραξαν·" "ol i singautut strong"]
+   ["σταύρωσον" "yu kilim em long kros"]
+   ["αὐτόν." "em"]],
+  15
+  [["ὁ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["Πειλᾶτος" "Pilatus"]
+   ["βουλόμενος" "i laik"]
+   ["ποιῆσαι" "wokim"]
+   ["τὸ" "[art.]"]
+   ["ἱκανὸν" "samting i scantua"]
+   ["τῷ" "[art.]"]
+   ["ὄχλῳ" "bungs manmeri"]
+   ["ἀπέλυσεν" "i lusim"]
+   ["αὐτοῖς" "long ol"]
+   ["τὸν" "[art.]"]
+   ["Βαραββᾶν," "Barabbas"]
+   ["καὶ" "na"]
+   ["παρέδωκεν" "i givim"]
+   ["τὸν" "[art.]"]
+   ["Ἰησοῦν" "Jesus"]
+   ["φραγελλώσας" "ol i whiplik em pinis"]
+   ["ἵνα" "bilong"]
+   ["σταυρωθῇ." "ol i ken kilim em long kros"]],
+  16
+  [["Οἱ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["στρατιῶται" "ol soldier"]
+   ["ἀπήγαγον" "ol i tekwe em i go"]
+   ["αὐτὸν" "em"]
+   ["ἔσω" "insait"]
+   ["τῆς" "[art.]"]
+   ["αὐλῆς," "bilong yad"]
+   ["ὅ" "we"]
+   ["ἐστιν" "em i stap"]
+   ["πραιτώριον," "praetorium"]
+   ["καὶ" "na"]
+   ["συνκαλοῦσιν" "ol i singautim olgeta"]
+   ["ὅλην" "olgeta"]
+   ["τὴν" "[art.]"]
+   ["σπεῖραν·" "spia man bung"]],
+  17
+  [["καὶ" "na"]
+   ["ἐνδιδύσκουσιν" "ol i putim"]
+   ["αὐτὸν" "em"]
+   ["πορφύραν" "klos retpela"]
+   ["καὶ" "na"]
+   ["περιτιθέασιν" "ol i putim raun long"]
+   ["αὐτῷ" "em"]
+   ["πλέξαντες" "ol i brayim"]
+   ["ἀκάνθινον" "han bilong nikspik"]
+   ["στέφανον·" "krown"]],
+  18
+  [["καὶ" "na"]
+   ["ἤρξαντο" "ol i stat"]
+   ["ἀσπάζεσθαι" "long salutim"]
+   ["αὐτόν·" "em"]
+   ["χαῖρε," "haria"]
+   ["βασιλεῦ" "king"]
+   ["τῶν" "[art.]"]
+   ["Ἰουδαίων·" "bilong ol man Jut"]],
+  19
+  [["καὶ" "na"]
+   ["ἔτυπτον" "ol i paitim"]
+   ["αὐτοῦ" "bilong em"]
+   ["τὴν" "[art.]"]
+   ["κεφαλὴν" "het"]
+   ["καλάμῳ" "long stik kainat"]
+   ["καὶ" "na"]
+   ["ἐνέπτυον" "ol i spitim"]
+   ["αὐτῷ," "em"]
+   ["καὶ" "na"]
+   ["τιθέντες" "ol i daunim"]
+   ["τὰ" "[art.]"]
+   ["γόνατα" "sol"]
+   ["προσεκύνουν" "ol i lotuim"]
+   ["αὐτῷ." "em"]],
+  20
+  [["καὶ" "na"]
+   ["ὅτε" "taim"]
+   ["ἐνέπαιξαν" "ol i seriim"]
+   ["αὐτῷ," "em"]
+   ["ἐξέδυσαν" "ol i tekwe klos bilong"]
+   ["αὐτὸν" "em"]
+   ["τὴν" "[art.]"]
+   ["πορφύραν" "klos retpela"]
+   ["καὶ" "na"]
+   ["ἐνέδυσαν" "ol i putim klos"]
+   ["αὐτὸν" "em"]
+   ["τὰ" "[art.]"]
+   ["ἱμάτια" "ol klos"]
+   ["αὐτοῦ." "bilong em"]
+   ["Καὶ" "na"]
+   ["ἐξάγουσιν" "ol i tekwe em i go ausait"]
+   ["αὐτὸν" "em"]
+   ["ἵνα" "bilong"]
+   ["σταυρώσουσιν." "ol bai kilim em long kros"]],
+  21
+  [["καὶ" "na"]
+   ["ἀγγαρεύουσιν" "ol i wokim karim"]
+   ["παράγοντά" "man i wokabaut i kam"]
+   ["τινα" "wanpela man"]
+   ["Σίμωνα" "Saimon"]
+   ["Κυρηναῖον," "man bilong Sairen"]
+   ["ἐρχόμενον" "i kam"]
+   ["ἀπ'" "long"]
+   ["ἀγροῦ," "gaden"]
+   ["τὸν" "[art.]"]
+   ["πατέρα" "papa"]
+   ["Ἀλεξάνδρου" "bilong Aleksanda"]
+   ["καὶ" "na"]
+   ["Ῥούφου," "bilong Rufus"]
+   ["ἵνα" "bilong"]
+   ["ἄρῃ" "em i karim"]
+   ["τὸν" "[art.]"]
+   ["σταυρὸν" "kros"]
+   ["αὐτοῦ." "bilong em"]],
+  22
+  [["καὶ" "Na"]
+   ["φέρουσιν" "ol i karim"]
+   ["αὐτὸν" "em"]
+   ["ἐπὶ" "long"]
+   ["τὸν" "[art.]"]
+   ["Γολγοθᾶν" "Golgota"]
+   ["τόπον," "ples"]
+   ["ὅ" "we"]
+   ["ἐστιν" "i stap"]
+   ["μεθερμηνευόμενον" "ol i tanim tok"]
+   ["κρανίου" "bilong skul bilong het"]
+   ["τόπος." "ples"]],
+  23
+  [["καὶ" "Na"]
+   ["ἐδίδουν" "ol i givim"]
+   ["αὐτῷ" "long em"]
+   ["ἐσμυρνισμένον" "ol i mixim mira wantaim"]
+   ["οἶνον·" "wain"]
+   ["ὃς" "tasol"]
+   ["δὲ" "em"]
+   ["οὐκ" "nogat"]
+   ["ἔλαβεν." "em i no kisim"]],
+  24
+  [["καὶ" "Na"]
+   ["σταυροῦσιν" "ol i salim long kros"]
+   ["αὐτὸν," "em"]
+   ["καὶ" "na"]
+   ["διαμερίζονται" "ol i skelim tupela long ol"]
+   ["τὰ" "[art.]"]
+   ["ἱμάτια" "ol klos"]
+   ["αὐτοῦ," "bilong em"]
+   ["βάλλοντες" "ol i trowen"]
+   ["κλῆρον" "klos long pawa"]
+   ["ἐπ'" "long"]
+   ["αὐτὰ" "olgeta"]
+   ["τίς" "husat"]
+   ["τί" "wanem"]
+   ["ἄρῃ." "em i ken kisim"]],
+  25
+  [["ἦν" "Em i stap"]
+   ["δὲ" "tasol"]
+   ["ὥρα" "klok"]
+   ["τρίτη" "tripela"]
+   ["καὶ" "na"]
+   ["ἐσταύρωσαν" "ol i salim em long kros"]
+   ["αὐτόν." "em"]],
+  26
+  [["καὶ" "Na"]
+   ["ἦν" "i stap"]
+   ["ἡ" "[art.]"]
+   ["ἐπιγραφὴ" "raiting bilong asua"]
+   ["τῆς" "[art.]"]
+   ["αἰτίας" "asua"]
+   ["αὐτοῦ" "bilong em"]
+   ["ἐπιγεγραμμένη·" "ol i raitim"]
+   ["ὁ" "[art.]"]
+   ["βασιλεὺς" "king"]
+   ["τῶν" "[art.]"]
+   ["Ἰουδαίων." "bilong ol man Juda"]],
+  27
+  [["Καὶ" "Na"]
+   ["σὺν" "wantaim"]
+   ["αὐτῷ" "em"]
+   ["σταυροῦσιν" "ol i salim long kros"]
+   ["δύο" "tupela"]
+   ["λῃστάς," "ol man stil"]
+   ["ἕνα" "wanpela"]
+   ["ἐκ" "long"]
+   ["δεξιῶν" "han sut"]
+   ["καὶ" "na"]
+   ["ἕνα" "wanpela"]
+   ["ἐξ" "long"]
+   ["εὐωνύμων" "han kais"]
+   ["αὐτοῦ." "bilong em"]],
+  29
+  [["καὶ" "Na"]
+   ["οἱ" "[art.]"]
+   ["παραπορευόμενοι" "ol i wokabaut i kam painim"]
+   ["ἐβλασφήμουν" "ol i tok nogut long"]
+   ["αὐτὸν" "em"]
+   ["κινοῦντες" "ol i gohet long"]
+   ["τὰς" "[art.]"]
+   ["κεφαλὰς" "ol het"]
+   ["αὐτῶν" "bilong ol"]
+   ["καὶ" "na"]
+   ["λέγοντες·" "ol i tok"]
+   ["οὐὰ" "au"]
+   ["ὁ" "[art.]"]
+   ["καταλύων" "man i bagarapim"]
+   ["τὸν" "[art.]"]
+   ["ναὸν" "tempel"]
+   ["καὶ" "na"]
+   ["οἰκοδομῶν" "i wokim bek"]
+   ["τρισὶν" "tripela"]
+   ["ἡμέραις," "de"]],
+  30
+  [["σῶσον" "Rausim"]
+   ["σεαυτὸν" "yuset"]
+   ["καταβὰς" "yusa i kamdau"]
+   ["ἀπὸ" "na"]
+   ["τοῦ" "[art.]"]
+   ["σταυροῦ." "kros"]],
+  31
+  [["ὁμοίως" "Olsem na"]
+   ["καὶ" "olsem tu"]
+   ["οἱ" "[art.]"]
+   ["ἀρχιερεῖς" "ol bikpela pris"]
+   ["ἐμπαίζοντες" "ol i maski long"]
+   ["πρὸς" "long"]
+   ["ἀλλήλους" "olgeta"]
+   ["μετὰ" "wantaim"]
+   ["τῶν" "[art.]"]
+   ["γραμματέων" "ol man i save rit lo"]
+   ["ἔλεγον·" "ol i tok"]
+   ["ἄλλους" "ol narapela man"]
+   ["ἔσωσεν," "em i save"]
+   ["ἑαυτὸν" "em yet"]
+   ["οὐ" "nogat"]
+   ["δύναται" "em inap"]
+   ["σῶσαι·" "karim aut"]],
+  32
+  [["ὁ" "[art.]"]
+   ["Χριστὸς" "Krais"]
+   ["ὁ" "[art.]"]
+   ["βασιλεὺς" "king"]
+   ["Ἰσραὴλ" "Yisrael"]
+   ["καταβάτω" "i kamdaun"]
+   ["νῦν" "nau"]
+   ["ἀπὸ" "na"]
+   ["τοῦ" "[art.]"]
+   ["σταυροῦ," "kros"]
+   ["ἵνα" "bilong"]
+   ["ἴδωμεν" "yumiru lukim"]
+   ["καὶ" "na"]
+   ["πιστεύσωμεν." "yumiru bilivim"]
+   ["καὶ" "na"]
+   ["οἱ" "[art.]"]
+   ["συνεσταυρωμένοι" "ol i salim wantaim long kros"]
+   ["σὺν" "wantaim"]
+   ["αὐτῷ" "em"]
+   ["ὠνείδιζον" "ol i tok nogut long"]
+   ["αὐτόν." "em"]],
+  33
+  [["Καὶ" "Na"]
+   ["γενομένης" "i kamap"]
+   ["ὥρας" "klok"]
+   ["ἕκτης" "sikis"]
+   ["σκότος" "tingting"]
+   ["ἐγένετο" "i kamap"]
+   ["ἐφ'" "antap"]
+   ["ὅλην" "olgeta"]
+   ["τὴν" "[art.]"]
+   ["γῆν" "graun"]
+   ["ἕως" "irstap"]
+   ["ὥρας" "klok"]
+   ["ἐνάτης." "nain"]],
+  34
+  [["καὶ" "na"]
+   ["τῇ" "[at.]"]
+   ["ἐνάτῃ" "nainpela"]
+   ["ὥρᾳ" "klok"]
+   ["ἐβόησεν" "i singaut olgeta"]
+   ["ὁ" "[at.]"]
+   ["Ἰησοῦς" "Jisas"]
+   ["φωνῇ" "singaut"]
+   ["μεγάλῃ·" "bikpela tru"]
+   ["ἑλωῒ" "Eloi"]
+   ["ἑλωῒ" "Eloi"]
+   ["λεμὰ" "lema"]
+   ["σαβαχθανεί;" "sabakthane"]
+   ["ὅ" "em i"]
+   ["ἐστιν" "stap"]
+   ["μεθερμηνευόμενον·" "i tok olsem long narapel tok"]
+   ["ὁ" "[at.]"]
+   ["θεός" "God"]
+   ["μου" "bilong mi"]
+   ["ὁ" "[at.]"]
+   ["θεός" "God"]
+   ["μου," "bilong mi"]
+   ["εἰς" "long"]
+   ["τί" "wanem as"]
+   ["ἐγκατέλιπές" "yu lusim"]
+   ["με;" "mi"]],
+  35
+  [["καί" "na"]
+   ["τινες" "sampela man"]
+   ["τῶν" "[at.]"]
+   ["παρεστώτων" "ol i sanap klostu"]
+   ["ἀκούσαντες" "ol i harim"]
+   ["ἔλεγον·" "ol i tok"]
+   ["ἴδε" "lukim"]
+   ["Ἡλείαν" "Elaisen"]
+   ["φωνεῖ." "i singaut"]],
+  36
+  [["δραμὼν" "i ran"]
+   ["δέ" "tasol"]
+   ["τις" "wanpela man"]
+   ["καὶ" "na"]
+   ["γεμίσας" "i pulimapim"]
+   ["σπόγγον" "spanj"]
+   ["ὄξους" "bilong swit wain igat kaikaisim"]
+   ["περιθεὶς" "i putim long"]
+   ["καλάμῳ" "kaiau"]
+   ["ἐπότιζεν" "i givim dring"]
+   ["αὐτόν," "em"]
+   ["λέγων·" "i tok olsem"]
+   ["ἄφετε" "lesia"]
+   ["ἴδωμεν" "yumi lukim"]
+   ["εἰ" "sapos"]
+   ["ἔρχεται" "em i kamap"]
+   ["Ἡλείας" "Elaisen"]
+   ["καθελεῖν" "i wokim i kirapim em i go daun"]
+   ["αὐτόν." "em"]],
+  37
+  [["ὁ" "[at.]"]
+   ["δὲ" "tasol"]
+   ["Ἰησοῦς" "Jisas"]
+   ["ἀφεὶς" "i lusim"]
+   ["φωνὴν" "singaut"]
+   ["μεγάλην" "bikpela tru"]
+   ["ἐξέπνευσεν." "i dai na win i lus"]],
+  38
+  [["καὶ" "na"]
+   ["τὸ" "[at.]"]
+   ["καταπέτασμα" "katapepesma"]
+   ["τοῦ" "[at.]"]
+   ["ναοῦ" "bilong tempel"]
+   ["ἐσχίσθη" "i bruk"]
+   ["εἰς" "long"]
+   ["δύο" "tu"]
+   ["ἀπὸ" "bihain long"]
+   ["ἄνωθεν" "antap yet"]
+   ["ἕως" "i go inap"]
+   ["κάτω." "daun"]],
+  39
+  [["ἰδὼν" "i lukim"]
+   ["δὲ" "tasol"]
+   ["ὁ" "[at.]"]
+   ["κεντυρίων" "senturion"]
+   ["ὁ" "[at.]"]
+   ["παρεστηκὼς" "i sanap"]
+   ["ἐξ" "bihain long"]
+   ["ἐναντίας" "arere"]
+   ["αὐτοῦ" "bilong em"]
+   ["ὅτι" "bilong wanem"]
+   ["οὕτως" "olsem"]
+   ["ἐξέπνευσεν" "i dai na win i lus"]
+   ["εἶπεν·" "i tok"]
+   ["ἀληθῶς" "tu"]
+   ["οὗτος" "dispela man"]
+   ["ὁ" "[at.]"]
+   ["ἄνθρωπος" "man"]
+   ["υἱὸς" "pikinini man"]
+   ["ἦν" "em i bin"]
+   ["θεοῦ." "bilong God"]],
+  40
+  [["Ἦσαν" "Ol i stap"]
+   ["δὲ" "tasol"]
+   ["καὶ" "na"]
+   ["γυναῖκες" "ol meri"]
+   ["ἀπὸ" "bihain long"]
+   ["μακρόθεν" "long we"]
+   ["θεωροῦσαι," "ol i lukluk"]
+   ["ἐν" "long ol"]
+   ["αἷς" "olgeta"]
+   ["καὶ" "na"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "[at.]"]
+   ["Μαγδαληνὴ" "Magdalene"]
+   ["καὶ" "na"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "[at.]"]
+   ["Ἰακώβου" "bilong Jekop"]
+   ["τοῦ" "[at.]"]
+   ["μικροῦ" "liklik"]
+   ["καὶ" "na"]
+   ["Ἰωσῆτος" "bilong Joset"]
+   ["μήτηρ" "mama"]
+   ["καὶ" "na"]
+   ["Σαλώμη," "Salome"]],
+  41
+  [["αἳ" "olgeta"]
+   ["ὅτε" "taim"]
+   ["ἦν" "em i bin"]
+   ["ἐν" "long"]
+   ["τῇ" "[at.]"]
+   ["Γαλιλαίᾳ" "Galili"]
+   ["ἠκολούθουν" "ol i bihainim em"]
+   ["αὐτῷ" "em"]
+   ["καὶ" "na"]
+   ["διηκόνουν" "ol i save wokim kaikai long em"]
+   ["αὐτῷ," "em"]
+   ["καὶ" "na"]
+   ["ἄλλαι" "narapela ol"]
+   ["πολλαὶ" "planti"]
+   ["αἱ" "[at.]"]
+   ["συναναβᾶσαι" "ol i go antap wantaim"]
+   ["αὐτῷ" "em"]
+   ["εἰς" "i go long"]
+   ["Ἱεροσόλυμα." "Yerusalayim"]],
+  42
+  [["Καὶ" "Na"]
+   ["ἤδη" "pinis nau"]
+   ["ὀψίας" "apinun"]
+   ["γενομένης," "i kamap"]
+   ["ἐπεὶ" "bilong wanem"]
+   ["ἦν" "em i bin"]
+   ["παρασκευή," "de bilong pripia"]
+   ["ὅ" "em i"]
+   ["ἐστιν" "stap"]
+   ["προσάββατον," "de pastaim long Sabat"]],
+  43
+  [["ἐλθὼν" "i kam"]
+   ["Ἰωσὴφ" "Yosep"]
+   ["[ὁ]" "[art.]"]
+   ["ἀπὸ" "bilong"]
+   ["Ἀριμαθαίας" "Arimatia"]
+   ["εὐσχήμων" "bikman gutpela nem"]
+   ["βουλευτής," "man bilong kaunsel"]
+   ["ὃς" "we"]
+   ["καὶ" "na"]
+   ["αὐτὸς" "em yet"]
+   ["ἦν" "i stap"]
+   ["προσδεχόμενος" "i wet long"]
+   ["τὴν" "[art.]"]
+   ["βασιλείαν" "kingdom"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "God"]
+   ["τολμήσας" "i kirap gutpela het"]
+   ["εἰσῆλθεν" "i go insait"]
+   ["πρὸς" "long"]
+   ["τὸν" "[art.]"]
+   ["Πειλᾶτον" "Pilat"]
+   ["καὶ" "na"]
+   ["ᾐτήσατο" "i askim"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "bodi"]
+   ["τοῦ" "[art.]"]
+   ["Ἰησοῦ." "Jesus"]],
+  44
+  [["ὁ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["Πειλᾶτος" "Pilat"]
+   ["ἐθαύμαζεν" "i wondarim"]
+   ["εἰ" "sapos"]
+   ["ἤδη" "pinis nau"]
+   ["τέθνηκεν," "i dai pinis"]
+   ["καὶ" "na"]
+   ["προσκαλεσάμενος" "i singautim"]
+   ["τὸν" "[art.]"]
+   ["κεντυρίωνα" "senturion"]
+   ["ἐπηρώτησεν" "i askim"]
+   ["αὐτὸν" "em"]
+   ["εἰ" "sapos"]
+   ["πάλαι" "kalong tuim"]
+   ["ἀπέθανεν·" "i dai pinis"]],
+  45
+  [["καὶ" "na"]
+   ["γνοὺς" "i save pinis"]
+   ["ἀπὸ" "bilong"]
+   ["τοῦ" "[art.]"]
+   ["κεντυρίωνος" "senturion"]
+   ["ἐδωρήσατο" "i givim"]
+   ["τὸ" "[art.]"]
+   ["πτῶμα" "bodi man i dai"]
+   ["τῷ" "long"]
+   ["Ἰωσήφ." "Yosep"]],
+  46
+  [["καὶ" "na"]
+   ["ἀγοράσας" "i baim"]
+   ["σινδόνα," "lin klos"]
+   ["καθελὼν" "i tekim em i kam daun"]
+   ["αὐτὸν" "em"]
+   ["ἐνείλησεν" "i rapim em"]
+   ["τῇ" "long"]
+   ["σινδόνι" "lin klos"]
+   ["καὶ" "na"]
+   ["κατέθηκεν" "i putim"]
+   ["αὐτὸν" "em"]
+   ["ἐν" "long"]
+   ["μνήματι" "graun pes"]
+   ["ὃ" "we"]
+   ["ἦν" "i stap"]
+   ["λελατομημένον" "ol i kotim"]
+   ["ἐκ" "bilong"]
+   ["πέτρας," "ston bikpela"]
+   ["καὶ" "na"]
+   ["προσεκύλισεν" "i rolim"]
+   ["λίθον" "ston"]
+   ["ἐπὶ" "antap long"]
+   ["τὴν" "[art.]"]
+   ["θύραν" "dua"]
+   ["τοῦ" "bilong"]
+   ["μνημείου." "graun pes"]],
+  47
+  [["ἡ" "[art.]"]
+   ["δὲ" "tasol"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "[art.]"]
+   ["Μαγδαληνὴ" "Meri bilong Magdala"]
+   ["καὶ" "na"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "[art.]"]
+   ["Ἰωσῆτος" "mama bilong Joses"]
+   ["ἐθεώρουν" "ol i lukim"]
+   ["ποῦ" "long wanem ples"]
+   ["τέθειται." "em i put"]]}}

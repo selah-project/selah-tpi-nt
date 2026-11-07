@@ -1,0 +1,644 @@
+{:lang :tpi,
+ :book :hebrews,
+ :chapter 10,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z",
+  14 "2026-10-18T08:24:21.966994514Z",
+  15 "2026-10-18T08:24:21.966994514Z",
+  16 "2026-10-18T08:24:21.966994514Z",
+  17 "2026-10-18T08:24:21.966994514Z",
+  18 "2026-10-18T08:24:21.966994514Z",
+  19 "2026-10-18T08:24:21.966994514Z",
+  20 "2026-10-18T08:24:21.966994514Z",
+  21 "2026-10-18T08:24:21.966994514Z",
+  22 "2026-10-18T08:24:21.966994514Z",
+  23 "2026-10-18T08:24:21.966994514Z",
+  24 "2026-10-18T08:24:21.966994514Z",
+  25 "2026-10-18T08:24:21.966994514Z",
+  26 "2026-10-18T08:24:21.966994514Z",
+  27 "2026-10-18T08:24:21.966994514Z",
+  28 "2026-10-18T08:24:21.966994514Z",
+  29 "2026-10-18T08:24:21.966994514Z",
+  30 "2026-10-18T08:24:21.966994514Z",
+  31 "2026-10-18T08:24:21.966994514Z",
+  32 "2026-10-18T08:24:21.966994514Z",
+  33 "2026-10-18T08:24:21.966994514Z",
+  34 "2026-10-18T08:24:21.966994514Z",
+  35 "2026-10-18T08:24:21.966994514Z",
+  36 "2026-10-18T08:24:21.966994514Z",
+  37 "2026-10-18T08:24:21.966994514Z",
+  38 "2026-10-18T08:24:21.966994514Z",
+  39 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Σκιὰν" "seda bilong"]
+   ["γὰρ" "bilong wanem"]
+   ["ἔχων" "i gat"]
+   ["ὁ" "[art.]"]
+   ["νόμος" "lo"]
+   ["τῶν" "[art.]"]
+   ["μελλόντων" "ol i laik kamap"]
+   ["ἀγαθῶν," "ol gutpela samting"]
+   ["οὐκ" "no"]
+   ["αὐτὴν" "em yet"]
+   ["τὴν" "[art.]"]
+   ["εἰκόνα" "piksa bilong"]
+   ["τῶν" "[art.]"]
+   ["πραγμάτων," "ol samting"]
+   ["κατ'" "long taim bilong"]
+   ["ἐνιαυτὸν" "yia"]
+   ["ταῖς" "[art.]"]
+   ["αὐταῖς" "ol dispela"]
+   ["θυσίαις" "ol ofa"]
+   ["αἷς" "we"]
+   ["προσφέρουσιν" "ol i brimgivim"]
+   ["εἰς" "long"]
+   ["τὸ" "[art.]"]
+   ["διηνεκὲς" "olgeta taim"]
+   ["οὐδέποτε" "neva"]
+   ["δύναται" "ol i ken"]
+   ["τοὺς" "[art.]"]
+   ["προσερχομένους" "ol i klostu wantaim"]
+   ["τελειῶσαι·" "mekim ol i pinis"]],
+  2
+  [["ἐπεὶ" "sapos"]
+   ["οὐκ" "no"]
+   ["ἂν" "drigat"]
+   ["ἐπαύσαντο" "ol i stop pinis"]
+   ["προσφερόμεναι," "ol i brimgivim"]
+   ["διὰ" "long"]
+   ["τὸ" "[art.]"]
+   ["μηδεμίαν" "wanpela nating"]
+   ["ἔχειν" "i gat"]
+   ["ἔτι" "moa"]
+   ["συνείδησιν" "save long rat o rong bilong en"]
+   ["ἁμαρτιῶν" "ol sin"]
+   ["τοὺς" "[art.]"]
+   ["λατρεύοντας" "ol i save wok long God"]
+   ["ἅπαξ" "wanpela taim"]
+   ["κεκαθαρισμένους;" "ol i klinim pinis"]],
+  3
+  [["ἀλλ'" "tasol"]
+   ["ἐν" "long"]
+   ["αὐταῖς" "ol dispela"]
+   ["ἀνάμνησις" "tingim bek"]
+   ["ἁμαρτιῶν" "ol sin"]
+   ["κατ'" "long"]
+   ["ἐνιαυτόν," "yia"]],
+  4
+  [["ἀδύνατον" "i no inap"]
+   ["γὰρ" "bilong wanem"]
+   ["αἷμα" "blut"]
+   ["ταύρων" "ol bulmakau man"]
+   ["καὶ" "na"]
+   ["τράγων" "ol meme man"]
+   ["ἀφαιρεῖν" "i rausim"]
+   ["ἁμαρτίας." "ol sin"]],
+  5
+  [["διὸ" "olsem na"]
+   ["εἰσερχόμενος" "i kamap insait long"]
+   ["εἰς" "long"]
+   ["τὸν" "[art.]"]
+   ["κόσμον" "graun bilong ol manmeri"]
+   ["λέγει," "i tok"]
+   ["θυσίαν" "ofa"]
+   ["καὶ" "na"]
+   ["προσφορὰν" "presen"]
+   ["οὐκ" "no"]
+   ["ἠθέλησας," "yu no laikim"]
+   ["σῶμα" "bodi"]
+   ["δὲ" "tasol"]
+   ["κατηρτίσω" "yu wokim gutpela"]
+   ["μοι·" "bilong mi"]],
+  6
+  [["ὁλοκαυτώματα" "ol ofa ol i kukim olgeta"]
+   ["καὶ" "na"]
+   ["περὶ" "bilong"]
+   ["ἁμαρτίας" "sin"]
+   ["οὐκ" "no"]
+   ["ηὐδόκησας·" "yu no amamas long"]],
+  7
+  [["τότε" "long taim dispela"]
+   ["εἶπον," "mi tok"]
+   ["ἰδοὺ" "lukim"]
+   ["ἥκω," "mi kamap"]
+   ["ἐν" "long"]
+   ["κεφαλίδι" "het bilong"]
+   ["βιβλίου" "bukrol"]
+   ["γέγραπται" "i rit het"]
+   ["περὶ" "bilong"]
+   ["ἐμοῦ," "mi"]
+   ["τοῦ" "[art.]"]
+   ["ποιῆσαι," "long mekim"]
+   ["ὁ" "[art.]"]
+   ["θεός," "God"]
+   ["τὸ" "[art.]"]
+   ["θέλημά" "laik bilong"]
+   ["σου." "bilong yu"]],
+  8
+  [["ἀνώτερον" "long hap antap long buk"]
+   ["λέγων" "i tok"]
+   ["ὅτι" "olsem"]
+   ["θυσίας" "ol ofa"]
+   ["καὶ" "na"]
+   ["προσφορὰς" "ol presen"]
+   ["καὶ" "na"]
+   ["ὁλοκαυτώματα" "ol ofa ol i kukim olgeta"]
+   ["καὶ" "na"]
+   ["περὶ" "bilong"]
+   ["ἁμαρτίας" "sin"]
+   ["οὐκ" "no"]
+   ["ἠθέλησας" "yu no laikim"]
+   ["οὐδὲ" "o"]
+   ["ηὐδόκησας," "yu no amamas long"]
+   ["αἵτινες" "ol dispela"]
+   ["κατὰ" "long"]
+   ["νόμον" "lo"]
+   ["προσφέρονται," "ol i brimgivim"]],
+  9
+  [["τότε" "long taim dispela"]
+   ["εἴρηκεν," "i tok"]
+   ["ἰδοὺ" "lukim"]
+   ["ἥκω" "mi kamap"]
+   ["τοῦ" "[art.]"]
+   ["ποιῆσαι" "long mekim"]
+   ["τὸ" "[art.]"]
+   ["θέλημά" "laik bilong"]
+   ["σου." "bilong yu"]
+   ["ἀναιρεῖ" "i rausim"]
+   ["τὸ" "[art.]"]
+   ["πρῶτον" "sampela pastaim"]
+   ["ἵνα" "bilong"]
+   ["τὸ" "[art.]"]
+   ["δεύτερον" "nambatu"]
+   ["στήσῃ·" "i sanap"]],
+  10
+  [["ἐν" "long"]
+   ["ᾧ" "dispela"]
+   ["θελήματι" "laik"]
+   ["ἡγιασμένοι" "yumi i kamap holi"]
+   ["ἐσμὲν" "yumi stap"]
+   ["διὰ" "long"]
+   ["τῆς" "[art.]"]
+   ["προσφορᾶς" "ofa"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "bodi"]
+   ["Ἰησοῦ" "bilong Jesus"]
+   ["Χριστοῦ" "bilong Kraist"]
+   ["ἐφάπαξ." "wanpela taim tasol"]],
+  11
+  [["Καὶ" "Na"]
+   ["πᾶς" "olgeta"]
+   ["μὲν" "tru"]
+   ["ἱερεὺς" "pris"]
+   ["ἕστηκεν" "i sanap"]
+   ["καθ'" "long"]
+   ["ἡμέραν" "de"]
+   ["λειτουργῶν" "i wokim wok bilong God"]
+   ["καὶ" "na"]
+   ["τὰς" "[at.]"]
+   ["αὐτὰς" "ol dispela"]
+   ["πολλάκις" "planti taim"]
+   ["προσφέρων" "i bringim"]
+   ["θυσίας," "ol ofa"]
+   ["αἵτινες" "ol dispela"]
+   ["οὐδέποτε" "neva"]
+   ["δύνανται" "ol inap"]
+   ["περιελεῖν" "rausim"]
+   ["ἁμαρτίας." "ol rong"]],
+  12
+  [["οὗτος" "Dispela man"]
+   ["δὲ" "tasol"]
+   ["μίαν" "wanpela"]
+   ["ὑπὲρ" "bilong"]
+   ["ἁμαρτιῶν" "bilong ol rong"]
+   ["προσενέγκας" "i bringim"]
+   ["θυσίαν" "ofa"]
+   ["εἰς" "long"]
+   ["τὸ" "[at.]"]
+   ["διηνεκὲς" "oltaim"]
+   ["ἐκάθισεν" "i sindaun"]
+   ["ἐν" "long"]
+   ["δεξιᾷ" "han rait"]
+   ["τοῦ" "[at.]"]
+   ["θεοῦ," "bilong God"]],
+  13
+  [["τὸ" "[at.]"]
+   ["λοιπὸν" "bihain"]
+   ["ἐκδεχόμενος" "i wet"]
+   ["ἕως" "inap"]
+   ["τεθῶσιν" "ol i putim"]
+   ["οἱ" "[at.]"]
+   ["ἐχθροὶ" "ol birua"]
+   ["αὐτοῦ" "bilong em"]
+   ["ὑποπόδιον" "futstul"]
+   ["τῶν" "[at.]"]
+   ["ποδῶν" "bilong ol fut"]
+   ["αὐτοῦ·" "bilong em"]],
+  14
+  [["μιᾷ" "wanpela"]
+   ["γὰρ" "bilong wanem"]
+   ["προσφορᾷ" "ofa"]
+   ["τετελείωκεν" "i pinisim"]
+   ["εἰς" "long"]
+   ["τὸ" "[at.]"]
+   ["διηνεκὲς" "oltaim"]
+   ["τοὺς" "[at.]"]
+   ["ἁγιαζομένους." "ol man ol i mekim holi"]],
+  15
+  [["μαρτυρεῖ" "i givim tok bilong witnes"]
+   ["δὲ" "na"]
+   ["ἡμῖν" "long yumi"]
+   ["καὶ" "na"]
+   ["τὸ" "[at.]"]
+   ["πνεῦμα" "Spirit"]
+   ["τὸ" "[at.]"]
+   ["ἅγιον·" "holi"]
+   ["μετὰ" "wantaim"]
+   ["γὰρ" "bilong wanem"]
+   ["τὸ" "[at.]"]
+   ["εἰρηκέναι," "i tok pinis"]],
+  16
+  [["αὕτη" "dispela"]
+   ["ἡ" "[at.]"]
+   ["διαθήκη" "kontrak"]
+   ["ἣν" "we"]
+   ["διαθήσομαι" "bai mi wokim"]
+   ["πρὸς" "wantaim"]
+   ["αὐτοὺς" "ol"]
+   ["μετὰ" "bihain"]
+   ["τὰς" "[at.]"]
+   ["ἡμέρας" "ol de"]
+   ["ἐκείνας," "dispela ol"]
+   ["λέγει" "i tok"]
+   ["κύριος," "Bikpela"]
+   ["διδοὺς" "i givim"]
+   ["νόμους" "ol lo"]
+   ["μου" "bilong mi"]
+   ["ἐπὶ" "long"]
+   ["καρδίας" "ol bel"]
+   ["αὐτῶν," "bilong ol"]
+   ["καὶ" "na"]
+   ["ἐπὶ" "long"]
+   ["τὴν" "[at.]"]
+   ["διάνοιαν" "tingting"]
+   ["αὐτῶν" "bilong ol"]
+   ["ἐπιγράψω" "bai mi raitim"]
+   ["αὐτούς," "ol"]],
+  17
+  [["καὶ" "Na"]
+   ["τῶν" "[at.]"]
+   ["ἁμαρτιῶν" "bilong ol rong"]
+   ["αὐτῶν" "bilong ol"]
+   ["καὶ" "na"]
+   ["τῶν" "[at.]"]
+   ["ἀνομιῶν" "bilong ol pasin i brukim lo"]
+   ["αὐτῶν" "bilong ol"]
+   ["οὐ" "no"]
+   ["μὴ" "no"]
+   ["μνησθήσομαι" "bai mi tingim bek"]
+   ["ἔτι." "moa"]],
+  18
+  [["ὅπου" "We"]
+   ["δὲ" "na"]
+   ["ἄφεσις" "pogiv"]
+   ["τούτων," "bilong ol dispela"]
+   ["οὐκέτι" "no moa"]
+   ["προσφορὰ" "ofa"]
+   ["περὶ" "bilong"]
+   ["ἁμαρτίας." "rong"]],
+  19
+  [["Ἔχοντες" "Olgeta i gat"]
+   ["οὖν," "olsem"]
+   ["ἀδελφοί," "ol brata"]
+   ["παρρησίαν" "strongpela konfidens"]
+   ["εἰς" "long"]
+   ["τὴν" "[at.]"]
+   ["εἴσοδον" "rot bilong go insait"]
+   ["τῶν" "[at.]"]
+   ["ἁγίων" "bilong ol ples holi tru"]
+   ["ἐν" "long"]
+   ["τῷ" "[at.]"]
+   ["αἵματι" "blut"]
+   ["Ἰησοῦ," "bilong Jises"]],
+  20
+  [["ἣν" "we"]
+   ["ἐνεκαίνισεν" "i opim"]
+   ["ἡμῖν" "bilong yumi"]
+   ["ὁδὸν" "rot"]
+   ["πρόσφατον" "nipela"]
+   ["καὶ" "na"]
+   ["ζῶσαν" "i gat laip"]
+   ["διὰ" "long"]
+   ["τοῦ" "[at.]"]
+   ["καταπετάσματος," "katen"]
+   ["τοῦτ'" "dispela"]
+   ["ἔστιν" "em i"]
+   ["τῆς" "[at.]"]
+   ["σαρκὸς" "bodi"]
+   ["αὐτοῦ," "bilong em"]],
+  21
+  [["καὶ" "na"]
+   ["ἱερέα" "pris"]
+   ["μέγαν" "bikpela"]
+   ["ἐπὶ" "long"]
+   ["τὸν" "[at.]"]
+   ["οἶκον" "haus"]
+   ["τοῦ" "[at.]"]
+   ["θεοῦ," "bilong God"]],
+  22
+  [["προσερχώμεθα" "yumi kam klostu"]
+   ["μετὰ" "wantaim"]
+   ["ἀληθινῆς" "trutpela"]
+   ["καρδίας" "bel"]
+   ["ἐν" "long"]
+   ["πληροφορίᾳ" "fulap strong bel"]
+   ["πίστεως," "bilong bilip"]
+   ["ῥεραντισμένοι" "ol i spakim"]
+   ["τὰς" "[art.]"]
+   ["καρδίας" "ol bel"]
+   ["ἀπὸ" "bilong"]
+   ["συνειδήσεως" "save nogut long tingting"]
+   ["πονηρᾶς" "nogut"]],
+  23
+  [["καὶ" "na"]
+   ["λελουσμένοι" "ol i wasim"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "bodi"]
+   ["ὕδατι" "wara"]
+   ["καθαρῷ," "klia"]
+   ["κατέχωμεν" "yumi holim fast"]
+   ["τὴν" "[art.]"]
+   ["ὁμολογίαν" "tok bilong strongim"]
+   ["τῆς" "[art.]"]
+   ["ἐλπίδος" "bel bilong wanem samting bai i kamap"]
+   ["ἀκλινῆ," "i no senis"]
+   ["πιστὸς" "man i save wokim olsem ol i tok"]
+   ["γὰρ" "bilong wanem"]
+   ["ὁ" "[art.]"]
+   ["ἐπαγγειλάμενος," "i tok prut long em"]],
+  24
+  [["καὶ" "na"]
+   ["κατανοῶμεν" "yumi lukluk gut long"]
+   ["ἀλλήλους" "ol narapela manmeri"]
+   ["εἰς" "bilong"]
+   ["παροξυσμὸν" "kisim strongpela laik"]
+   ["ἀγάπης" "bilong olsem laikim manmeri"]
+   ["καὶ" "na"]
+   ["καλῶν" "gutpela"]
+   ["ἔργων," "ol wok"]],
+  25
+  [["μὴ" "nogat"]
+   ["ἐγκαταλείποντες" "ol i lusim"]
+   ["τὴν" "[art.]"]
+   ["ἐπισυναγωγὴν" "sancting bilong ol i kam tupela tupela"]
+   ["ἑαυτῶν," "bilong ol yet"]
+   ["καθὼς" "olsem"]
+   ["ἔθος" "pasin bilong ol"]
+   ["τισίν," "ol sampela man"]
+   ["ἀλλὰ" "tasol"]
+   ["παρακαλοῦντες," "ol i strongim hart na helpim"]
+   ["καὶ" "na"]
+   ["τοσούτῳ" "olsem olgeta"]
+   ["μᾶλλον" "moa"]
+   ["ὅσῳ" "olsem"]
+   ["βλέπετε" "yumi lukim"]
+   ["ἐγγίζουσαν" "i kam klostu"]
+   ["τὴν" "[art.]"]
+   ["ἡμέραν." "de"]],
+  26
+  [["Ἑκουσίως" "bilong laik bilong yu yet"]
+   ["γὰρ" "bilong wanem"]
+   ["ἁμαρτανόντων" "ol man i wokim olgeta samting nogut"]
+   ["ἡμῶν" "bilong yumi"]
+   ["μετὰ" "bihain long"]
+   ["τὸ" "[art.]"]
+   ["λαβεῖν" "kisim"]
+   ["τὴν" "[art.]"]
+   ["ἐπίγνωσιν" "save gut long samting"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας," "tru"]
+   ["οὐκέτι" "i no moa"]
+   ["περὶ" "bilong"]
+   ["ἁμαρτιῶν" "olgeta samting nogut"]
+   ["ἀπολείπεται" "i no gat moa"]
+   ["θυσία," "ofa"]],
+  27
+  [["φοβερὰ" "bilong scare olgeta"]
+   ["δέ" "tasol"]
+   ["τις" "wanpela"]
+   ["ἐκδοχὴ" "wetim"]
+   ["κρίσεως" "bilong kot"]
+   ["καὶ" "na"]
+   ["πυρὸς" "paia"]
+   ["ζῆλος" "strongpela bel nogut"]
+   ["ἐσθίειν" "bilong kaikai"]
+   ["μέλλοντος" "i laik"]
+   ["τοὺς" "[art.]"]
+   ["ὑπεναντίους." "ol i sanem long en"]],
+  28
+  [["ἀθετήσας" "man i no ken lukim olsem"]
+   ["τις" "wanpela man"]
+   ["νόμον" "lo"]
+   ["Μωϋσέως" "bilong Mose"]
+   ["χωρὶς" "wantaim nogat"]
+   ["οἰκτιρμῶν" "marimari"]
+   ["ἐπὶ" "long"]
+   ["δυσὶν" "tupela"]
+   ["ἢ" "o"]
+   ["τρισὶν" "tripela"]
+   ["μάρτυσιν" "ol man i lukim na tok"]
+   ["ἀποθνῄσκει·" "em i dai"]],
+  29
+  [["πόσῳ" "hamas"]
+   ["δοκεῖτε" "yupela tingting"]
+   ["χείρονος" "moa nogut"]
+   ["ἀξιωθήσεται" "bai i kisim"]
+   ["τιμωρίας" "penalti"]
+   ["ὁ" "[art.]"]
+   ["τὸν" "[art.]"]
+   ["υἱὸν" "pikinini man"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "God"]
+   ["καταπατήσας," "man i pairapim aninit"]
+   ["καὶ" "na"]
+   ["τὸ" "[art.]"]
+   ["αἷμα" "blut"]
+   ["τῆς" "[art.]"]
+   ["διαθήκης" "kontrak"]
+   ["κοινὸν" "samting bilong olgeta man"]
+   ["ἡγησάμενος" "i tingting olsem"]
+   ["ἐν" "long"]
+   ["ᾧ" "em"]
+   ["ἡγιάσθη," "i kamap holi"]
+   ["καὶ" "na"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "Spirit"]
+   ["τῆς" "[art.]"]
+   ["χάριτος" "gras bilong God"]
+   ["ἐνυβρίσας;" "i bagarapim nem"]],
+  30
+  [["οἴδαμεν" "mipela save"]
+   ["γὰρ" "bilong wanem"]
+   ["τὸν" "[art.]"]
+   ["εἰπόντα," "i tok"]
+   ["ἐμοὶ" "long mi"]
+   ["ἐκδίκησις," "pait bilong pai bek"]
+   ["ἐγὼ" "mi yet"]
+   ["ἀνταποδώσω·" "bai mi givim bek"]
+   ["καὶ" "na"]
+   ["πάλιν," "gen"]
+   ["κρινεῖ" "bai i kot"]
+   ["κύριος" "Bikpela"]
+   ["τὸν" "[art.]"]
+   ["λαὸν" "ol manmeri"]
+   ["αὐτοῦ." "bilong em"]],
+  31
+  [["φοβερὸν" "samting bilong scare olgeta"]
+   ["τὸ" "[art.]"]
+   ["ἐμπεσεῖν" "long pundaun"]
+   ["εἰς" "long"]
+   ["χεῖρας" "ol han"]
+   ["θεοῦ" "God"]
+   ["ζῶντος." "bilong man i gat laip"]],
+  32
+  [["Ἀναμιμνῄσκεσθε" "yumi tingim bek"]
+   ["δὲ" "tasol"]
+   ["τὰς" "[at.]"]
+   ["πρότερον" "bipo"]
+   ["ἡμέρας," "ol de"]
+   ["ἐν" "long"]
+   ["αἷς" "olsem"]
+   ["φωτισθέντες" "ol i skraim yupela"]
+   ["πολλὴν" "bigpela"]
+   ["ἄθλησιν" "pait tru"]
+   ["ὑπεμείνατε" "yupela holim pas"]
+   ["παθημάτων," "bilong ol pen"]],
+  33
+  [["τοῦτο" "dispela"]
+   ["μὲν" "tru"]
+   ["ὀνειδισμοῖς" "ol tok bilong sem"]
+   ["τε" "tu"]
+   ["καὶ" "na"]
+   ["θλίψεσιν" "ol traikel"]
+   ["θεατριζόμενοι," "ol i lukluk olsem sel"]
+   ["τοῦτο" "dispela"]
+   ["δὲ" "tasol"]
+   ["κοινωνοὶ" "ol wanbel wantaim"]
+   ["τῶν" "[at.]"]
+   ["οὕτως" "olsem"]
+   ["ἀναστρεφομένων" "ol i wokabaut"]
+   ["γενηθέντες·" "ol i kamap"]],
+  34
+  [["καὶ" "na"]
+   ["γὰρ" "bilong wanem"]
+   ["τοῖς" "[at.]"]
+   ["δεσμίοις" "ol man bilong kalabus"]
+   ["συνεπαθήσατε," "yupela hungre tu"]
+   ["καὶ" "na"]
+   ["τὴν" "[at.]"]
+   ["ἁρπαγὴν" "stelin"]
+   ["τῶν" "[at.]"]
+   ["ὑπαρχόντων" "ol samting ol i gat"]
+   ["ὑμῶν" "bilong yupela"]
+   ["μετὰ" "wantaim"]
+   ["χαρᾶς" "belisi"]
+   ["προσεδέξασθε," "yupela tekim ol"]
+   ["γινώσκοντες" "yupela save"]
+   ["ἔχειν" "gat"]
+   ["ἑαυτοὺς" "yupelaself"]
+   ["κρείσσονα" "betpela samting"]
+   ["ὕπαρξιν" "olproperties"]
+   ["καὶ" "na"]
+   ["μένουσαν." "i stap"]],
+  35
+  [["μὴ" "no"]
+   ["ἀποβάλητε" "yupela no ken troawe"]
+   ["οὖν" "olsem na"]
+   ["τὴν" "[at.]"]
+   ["παρρησίαν" "tok stret"]
+   ["ὑμῶν," "bilong yupela"]
+   ["ἥτις" "we"]
+   ["ἔχει" "em i gat"]
+   ["μεγάλην" "bikpela"]
+   ["μισθαποδοσίαν," "pe bilong wok"]],
+  36
+  [["ὑπομονῆς" "bilong holim pas"]
+   ["γὰρ" "bilong wanem"]
+   ["ἔχετε" "yupela nidim"]
+   ["χρείαν" "halting"]
+   ["ἵνα" "bilong"]
+   ["τὸ" "[at.]"]
+   ["θέλημα" "laik bilong God"]
+   ["τοῦ" "[at.]"]
+   ["θεοῦ" "God"]
+   ["ποιήσαντες" "yupela wokim"]
+   ["κομίσησθε" "bai yupela kisim"]
+   ["τὴν" "[at.]"]
+   ["ἐπαγγελίαν." "promis"]],
+  37
+  [["ἔτι" "yet"]
+   ["γὰρ" "bilong wanem"]
+   ["μικρὸν" "liklik taim"]
+   ["ὅσον" "olsem"]
+   ["ὅσον," "olsem"]
+   ["ὁ" "[at.]"]
+   ["ἐρχόμενος" "man i kam"]
+   ["ἥξει" "bai em kamap"]
+   ["καὶ" "na"]
+   ["οὐ" "no"]
+   ["χρονίσει·" "bai em wie long taim"]],
+  38
+  [["ὁ" "[at.]"]
+   ["δὲ" "tasol"]
+   ["δίκαιός" "man stret"]
+   ["μου" "bilong mi"]
+   ["ἐκ" "bilong"]
+   ["πίστεως" "bilong bilip"]
+   ["ζήσεται," "bai em wokabaut"]
+   ["καὶ" "na"]
+   ["ἐὰν" "sapos"]
+   ["ὑποστείληται," "em ritwe"]
+   ["οὐκ" "no"]
+   ["εὐδοκεῖ" "em amamas long en"]
+   ["ἡ" "[at.]"]
+   ["ψυχή" "sou bilong man"]
+   ["μου" "bilong mi"]
+   ["ἐν" "long"]
+   ["αὐτῷ." "en"]],
+  39
+  [["ἡμεῖς" "yumipela"]
+   ["δὲ" "tasol"]
+   ["οὐκ" "no"]
+   ["ἐσμὲν" "mipela i stap"]
+   ["ὑποστολῆς" "bilong ritwe"]
+   ["εἰς" "long"]
+   ["ἀπώλειαν," "bagarap"]
+   ["ἀλλὰ" "tasol"]
+   ["πίστεως" "bilong bilip"]
+   ["εἰς" "long"]
+   ["περιποίησιν" "kisim bek na holim"]
+   ["ψυχῆς." "bilong sou"]]}}
